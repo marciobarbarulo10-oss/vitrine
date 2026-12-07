@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-label="Saída do comando nota com os dados de exemplo">
+<rect width="900" height="320" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328">
+<text x="20" y="34" xml:space="preserve" fill="#0969da">$ python skill/scripts/vitrine.py nota</text>
+<text x="20" y="54" xml:space="preserve" font-weight="bold">Nota: 62.4/100 (sem histórico desde a medição anterior, sem histórico na semana)</text>
+<text x="20" y="74" xml:space="preserve">Aderência às vagas 25.5/30 · Perfil 16.2/25 · Vitrine de projetos 15.5/25 · Atividade e rede</text>
+<text x="20" y="94" xml:space="preserve">    5.2/20</text>
+<text x="20" y="114" xml:space="preserve">Fontes: perfil 2026-01-05 · vagas 2026-01-05 · GitHub 2026-01-05</text>
+<text x="20" y="134" xml:space="preserve"></text>
+<text x="20" y="154" xml:space="preserve">Onde a nota está sendo perdida (20 checagens):</text>
+<text x="20" y="174" xml:space="preserve">- [atividade] Cinco comentários em 7 dias: 0/4. 0 comentário(s) em 7 dias.</text>
+<text x="20" y="194" xml:space="preserve">- [aderencia] Termos das vagas presentes no perfil: 20.7/24. 86% do peso dos termos de 3 vagas.</text>
+<text x="20" y="214" xml:space="preserve">    Faltam: Git, ETL, Comunicação.</text>
+<text x="20" y="234" xml:space="preserve">- [perfil] Experiências recentes com descrição: 0/3. 0 de 2 experiências recentes com descrição de</text>
+<text x="20" y="254" xml:space="preserve">    200+ caracteres.</text>
+<text x="20" y="274" xml:space="preserve">- [vitrine] Dois itens ou mais em Destaques: 0/3. 0 item(ns) em Destaques.</text>
+<text x="20" y="294" xml:space="preserve">- [atividade] Quatro posts em 30 dias: 1/4. 1 post(s) em 30 dias.</text>
+</g>
+</svg>

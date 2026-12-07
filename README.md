@@ -1,5 +1,7 @@
 # Vitrine
 
+[![Testes](https://github.com/marciobarbarulo10-oss/vitrine/actions/workflows/testes.yml/badge.svg)](https://github.com/marciobarbarulo10-oss/vitrine/actions/workflows/testes.yml)
+
 Mede o perfil do LinkedIn e o GitHub como vitrine profissional, dá uma nota de
 0 a 100 que pode ser medida de novo, e transforma o que derruba a nota em uma
 tarefa curta por dia.
@@ -65,6 +67,10 @@ python skill\scripts\vitrine.py nota
 python skill\scripts\vitrine.py hoje
 ```
 
+Saída do `nota` com os dados fictícios de `exemplo/`:
+
+![Saída do comando nota com os dados de exemplo](docs/exemplo-nota.svg)
+
 `nota` grava `nota.json` e acrescenta uma linha em `historico.jsonl`. `hoje`
 diz a rotina do dia e as checagens com mais pontos em aberto.
 
@@ -120,6 +126,8 @@ painel/
 exemplo/                 estado fictício para testar
 agendamento/             modelo da tarefa diária
 tests/                   testes do motor de nota
+docs/                    imagem da saída com os dados de exemplo
+.github/workflows/       testes rodando no GitHub Actions
 ```
 
 ## Limites e privacidade
@@ -142,7 +150,7 @@ tests/                   testes do motor de nota
 python -m unittest discover -s tests -v
 ```
 
-Os testes cobrem a regra de comparação de termos, os pesos, a nota dos dados de
+Os testes rodam no GitHub Actions a cada envio. Eles cobrem a regra de comparação de termos, os pesos, a nota dos dados de
 exemplo e a divisão das checagens entre LinkedIn e GitHub.
 
 ## Como foi feito
